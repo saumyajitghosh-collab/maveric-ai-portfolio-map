@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maveric AI Portfolio Compass — business areas, AI offerings and market fit</title>
+  <meta name="description" content="An interactive map of Maveric's AI platforms and solutions to banking business areas and processes, with a market-fit analysis and a play builder.">
+  <meta name="theme-color" content="#1F4E8C">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F4E8C'/%3E%3Cpath d='M13 50 L32 11 L51 50 Z' fill='%23D12078'/%3E%3Cpath d='M24 50 L32 32 L40 50 Z' fill='%23ffffff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css?v=1.5">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#overview" aria-label="Maveric AI Portfolio Compass — overview">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-word">MAVERIC</span>
+          <span class="brand-sub">AI Portfolio Compass</span>
+        </span>
+      </a>
+      <div class="search" role="search">
+        <label class="sr-only" for="globalSearch">Search offerings, business areas and processes</label>
+        <input id="globalSearch" type="search" placeholder="Search offerings, areas, processes…" autocomplete="off" spellcheck="false">
+        <div id="searchResults" class="search-results" hidden></div>
+      </div>
+      <a class="top-link" href="#guide">Discussion guide</a>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Views">
+    <div class="container tabs-inner" id="tabs">
+      <button class="tab" data-view="overview">Overview</button>
+      <button class="tab" data-view="offerings">Offerings</button>
+      <button class="tab" data-view="areas">Business areas</button>
+      <button class="tab" data-view="matrix">Fit matrix</button>
+      <button class="tab" data-view="markets">Market fit</button>
+      <button class="tab" data-view="prospects">Prospects</button>
+      <button class="tab" data-view="play">Play builder</button>
+      <button class="tab" data-view="guide">Discussion guide</button>
+      <button class="tab" data-view="sources">Sources</button>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section class="view" id="view-overview" data-view="overview" aria-label="Overview"></section>
+    <section class="view" id="view-offerings" data-view="offerings" aria-label="Offerings"></section>
+    <section class="view" id="view-areas" data-view="areas" aria-label="Business areas"></section>
+    <section class="view" id="view-matrix" data-view="matrix" aria-label="Fit matrix"></section>
+    <section class="view" id="view-markets" data-view="markets" aria-label="Market fit"></section>
+    <section class="view" id="view-prospects" data-view="prospects" aria-label="Prospects"></section>
+    <section class="view" id="view-play" data-view="play" aria-label="Play builder"></section>
+    <section class="view" id="view-guide" data-view="guide" aria-label="Discussion guide"></section>
+    <section class="view" id="view-sources" data-view="sources" aria-label="Sources"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand"><span class="brand-mark small" aria-hidden="true"></span> Maveric AI Portfolio Compass</div>
+        <p>An independent concept prototype by Saumyajit Ghosh · v1.5 · 26 December 2026. Not a Maveric Systems product or an official rating.</p>
+      </div>
+      <div class="footer-meta">
+        <p>Offering details: Maveric Systems public pages. Market data: third-party research. See <a href="#sources">Sources</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="drawer" class="drawer" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js?v=1.5"></script>
+  <script src="prospects.js?v=1.5"></script>
+  <script src="prospects-additions.js?v=1.5"></script>
+  <script src="app.js?v=1.5"></script>
+</body>
+</html>
